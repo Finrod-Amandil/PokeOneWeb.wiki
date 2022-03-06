@@ -4,7 +4,7 @@
 
          git clone https://github.com/Finrod-Amandil/PokeOneWeb.git
 
-3. open powershell/cmd/shell into the "PokeOneWeb" directory
+3. open powershell/cmd/shell and change into the "PokeOneWeb" directory
 ![image](https://user-images.githubusercontent.com/21998757/156917485-9770fc71-ad78-4a31-ba57-7bd11d70e830.png)
 
 4. you can now run the initial build for the docker containers (db and backend). This step can take quite a long time on first run, as the database data import is quite slow (10-30 min). This is only done once.

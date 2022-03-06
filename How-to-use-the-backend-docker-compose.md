@@ -1,2 +1,15 @@
-1.         git clone https://github.com/Finrod-Amandil/PokeOneWeb.git
-2.
+1. Install Docker Desktop: https://www.docker.com/products/docker-desktop
+
+2. Download the git repo to the local machine:
+
+         git clone https://github.com/Finrod-Amandil/PokeOneWeb.git
+
+3. open powershell/cmd/shell into the "PokeOneWeb" directory
+![image](https://user-images.githubusercontent.com/21998757/156917485-9770fc71-ad78-4a31-ba57-7bd11d70e830.png)
+
+4. you can now run the initial build for the docker containers (db and backend). This step can take quite a long time on first run, as the database data import is quite slow (10-30 min). This is only done once.
+
+         docker-compose up
+
+5. You should now see the containers in your Docker Desktop window:
+![image](https://user-images.githubusercontent.com/21998757/156917645-d63bcee0-ffc5-4040-ae21-50bdbd796474.png)

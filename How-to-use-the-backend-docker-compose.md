@@ -13,3 +13,6 @@
 
 5. You should now see the containers in your Docker Desktop window:
 ![image](https://user-images.githubusercontent.com/21998757/156917645-d63bcee0-ffc5-4040-ae21-50bdbd796474.png)
+
+6. If the docker containers work, you should get an answer in your browser on https://localhost:5001/api/move/getallnames
+![image](https://user-images.githubusercontent.com/21998757/156919269-c9f813a8-6fa6-4462-a00a-1bed5080d73f.png)

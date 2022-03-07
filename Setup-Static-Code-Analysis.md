@@ -1,5 +1,5 @@
 # Overview
-We use [SonarCloud](https://sonarcloud.io/organizations/poke-one-web/projects) to automatically analyze our code-base to ensure a certain amount of code quality. For both parts of the project (Backend and Frontend) there is a separate project on SonarCloud.
+We use [SonarCloud](https://sonarcloud.io/organizations/poke-one-web/projects) to automatically analyze our code-base to ensure a certain amount of code quality. For both parts of the project (Backend and Frontend) there is a separate project on SonarCloud. The usage of SonarCloud is free and the projects are publicly available.
 
 ## Quality Gate
 To ensure a certain amount of quality we use the so-called Quality Gates which are in place to gatekeep new code in pull requests. With this, we want to guarantee that the new code that is not on the master branch is in a satisfying state concerning quality. Our Quality Gates specifications can be found [here](https://sonarcloud.io/organizations/poke-one-web/quality_gates/show/9).

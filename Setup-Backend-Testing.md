@@ -15,3 +15,6 @@ To mock certain classes in unit tests we use this framework, which is a standard
 The purpose of this framework is solely convenience. It enables us to auto-generate classes and the data that is stored within. This is mostly used for model classes that store information.
 ### FluentAssertion
 This framework is to improve the assertion in the test cases. It enables us to write more understandable asserts which will benefit us in the maintainability of our tests.
+
+## Automation
+`tbd`

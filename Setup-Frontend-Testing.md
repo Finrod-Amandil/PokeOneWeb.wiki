@@ -11,5 +11,4 @@ We use the frameworks that are listed afterwards to perform unit tests the best 
 This is the standard framework to implement unit tests with Angular.
 
 # Test execcution
-For test execution you can change into the directory */PokeOneWeb/Frontend/pokeoneweb/* and execute the following command:
-`ng test`
+For test execution you can change into the directory */PokeOneWeb/Frontend/pokeoneweb/* and execute the command `ng test`.

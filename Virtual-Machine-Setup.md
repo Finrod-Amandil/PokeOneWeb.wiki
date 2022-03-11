@@ -1,7 +1,7 @@
 # Virtual Machine Setup
 
 ### Installation and configuration
-`
+```shell
 # Passwort ändern von Linuxuser
 passwd
 
@@ -46,10 +46,10 @@ sudo apt-get update; \
   sudo apt-get install -y apt-transport-https && \
   sudo apt-get update && \
   sudo apt-get install -y aspnetcore-runtime-6.0
-`
+```
 
 ### Configure apache2
-`
+```
 <VirtualHost *:443>
         ...
         <Directory "/opt/PokeOneWeb.WebApp">
@@ -73,4 +73,4 @@ sudo apt-get update; \
          ProxyPassReverse /api http://127.0.0.1:5000/api
          ...
 </VirtualHost>
-`
+```

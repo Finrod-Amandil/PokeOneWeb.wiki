@@ -14,3 +14,4 @@ Core aspects of the project include:
   * Guide pages to present guides on other game aspects in a freer form (wiki page style)
   * Frequently Asked Questions (FAQ) with answers
   * About page clarifying contributing players and other persons, and sources of data presented
+* Automatic updating of the existing guide so that the website always shows the same data as the spreadsheet guide.

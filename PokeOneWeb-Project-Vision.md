@@ -15,3 +15,5 @@ Core aspects of the project include:
   * Frequently Asked Questions (FAQ) with answers
   * About page clarifying contributing players and other persons, and sources of data presented
 * Automatic updating of the existing guide so that the website always shows the same data as the spreadsheet guide.
+
+Furthermore, a large set of tools, guides and further features have been conceived which will be added after the minimum viable product outlined above is finished.

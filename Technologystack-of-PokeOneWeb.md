@@ -3,6 +3,7 @@
 * [HTML](https://www.w3.org/html/)
 * [CSS](https://www.w3.org/Style/CSS/)
 * [Angular](https://angular.io/)
+* [Jasmine](https://jasmine.github.io/)
 
 # Backend
 * [MSSQL](https://www.microsoft.com/de-de/sql-server/)

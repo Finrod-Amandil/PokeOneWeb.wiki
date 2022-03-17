@@ -99,6 +99,12 @@ WantedBy=multi-user.target
 ```
 
 #### /etc/PokeOneWeb.Api/.env
+
+---
+**NOTE**
+This file contains sensitive data and access permissions should be correctly set, e.g. 400
+---
+
 ```
 ConnectionStrings__DefaultConnection=Data Source=localhost,1433;Database=PokeOneWeb;MultipleActiveResultSets=true;User Id=p1backend;Password=xxxx;
 ConnectionStrings__ReadModelConnection=Data Source=localhost,1433;Database=PokeOneWebReadModel;MultipleActiveResultSets=true;User Id=p1backend;Password=xxxx;

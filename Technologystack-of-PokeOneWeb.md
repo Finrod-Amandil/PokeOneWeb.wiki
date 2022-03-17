@@ -1,14 +1,14 @@
 # Frontend
-* Javascript
-* HTML
-* CSS
-* Angular
+* [Javascript](https://www.javascript.com/)
+* [HTML](https://www.w3.org/html/)
+* [CSS](https://www.w3.org/Style/CSS/)
+* [Angular](https://angular.io/)
 
 # Backend
-* MSSQL
-* .NET
-* Docker
+* [MSSQL](https://www.microsoft.com/de-de/sql-server/)
+* [.NET](https://dotnet.microsoft.com/en-us/)
+* [Docker](https://www.docker.com/)
 
 # CI/CD
-* Github
-* Github Actions
+* [Github](https://github.com/)
+* [Github Actions](https://github.com/features/actions)

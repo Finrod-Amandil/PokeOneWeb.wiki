@@ -101,9 +101,7 @@ WantedBy=multi-user.target
 #### /etc/PokeOneWeb.Api/.env
 
 ---
-**NOTE**
-
-This file contains sensitive data and access permissions should be correctly set, e.g. 400
+_This file contains sensitive data and access permissions should be correctly set, e.g. 400_
 ---
 
 ```

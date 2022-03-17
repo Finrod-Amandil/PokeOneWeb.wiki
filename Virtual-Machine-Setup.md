@@ -74,3 +74,40 @@ sudo apt-get update; \
          ...
 </VirtualHost>
 ```
+
+### Configure PokeOneWeb.Api Service
+#### /etc/systemd/system/p1backend.service
+```
+[Unit]
+Description=PokeOneWeb.Api
+
+[Service]
+WorkingDirectory=/opt/PokeOneWeb.Api
+ExecStart=/opt/PokeOneWeb.Api/PokeOneWeb.WebApi
+Restart=always
+# Restart service after 10 seconds if the dotnet service crashes:
+RestartSec=10
+KillSignal=SIGINT
+SyslogIdentifier=p1backend
+User=p1backend
+Environment=ASPNETCORE_ENVIRONMENT=Production
+Environment=DOTNET_PRINT_TELEMETRY_MESSAGE=false
+EnvironmentFile=/etc/PokeOneWeb.Api/.env
+
+[Install]
+WantedBy=multi-user.target
+```
+
+#### /etc/PokeOneWeb.Api/.env
+```
+ConnectionStrings__DefaultConnection=Data Source=localhost,1433;Database=PokeOneWeb;MultipleActiveResultSets=true;User Id=p1backend;Password=xxxx;
+ConnectionStrings__ReadModelConnection=Data Source=localhost,1433;Database=PokeOneWebReadModel;MultipleActiveResultSets=true;User Id=p1backend;Password=xxxx;
+```
+
+#### Enable and start service
+```
+sudo useradd -r -s /sbin/nologin p1backend
+sudo systemctl enable p1backend
+sudo systemctl start p1backend
+sudo systemctl status p1backend
+```

@@ -12,3 +12,4 @@
 # CI/CD
 * [Github](https://github.com/)
 * [Github Actions](https://github.com/features/actions)
+* [SonarScan](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/)

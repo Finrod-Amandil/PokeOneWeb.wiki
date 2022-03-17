@@ -102,6 +102,7 @@ WantedBy=multi-user.target
 
 ---
 **NOTE**
+
 This file contains sensitive data and access permissions should be correctly set, e.g. 400
 ---
 

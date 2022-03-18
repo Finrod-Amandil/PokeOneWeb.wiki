@@ -1,13 +1,31 @@
 # PokeOneWeb.WebApp
+[Workflow PokeOneWebapp](https://github.com/Finrod-Amandil/PokeOneWeb/actions/workflows/pokeone-webapp.yaml)
 1. Checkout source
-2. NPM install dependencies
-3. NPM build
-4. NPM test
-5. Deployment to dev
+2. Scan Sonar
+3. NPM install dependencies
+4. NPM build
+5. NPM test
+6. Deployment to dev
+
+[Workflow PokeOneWebapp Pull Request](https://github.com/Finrod-Amandil/PokeOneWeb/actions/workflows/pokeone-webapp-pr.yaml)
+1. Checkout source
+2. Scan Sonar
+3. NPM install dependencies
+4. NPM build
+5. NPM test
 
 # PokeOneWeb.Api
+### [Workflow PokeOneApi](https://github.com/Finrod-Amandil/PokeOneWeb/actions/workflows/pokeone-api.yaml)
 1. Checkout source
-2. Dotnet install dependencies
-3. Dotnet build
-4. Dotnet test
-5. Deployment to dev
+2. Scan Sonar
+3. Dotnet install dependencies
+4. Dotnet build
+5. Dotnet test
+6. Deployment to dev
+
+### [Workflow PokeOneApi Pull Request](https://github.com/Finrod-Amandil/PokeOneWeb/actions/workflows/pokeone-api-pr.yaml)
+1. Checkout source
+2. Scan Sonar
+3. Dotnet install dependencies
+4. Dotnet build
+5. Dotnet test

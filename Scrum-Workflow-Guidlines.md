@@ -7,7 +7,7 @@ When is a feature ready to be implemented
 
 # Definition of Done
 When is a feature done and ready to release?
-* Acceptance Criterias are covered with Integration, System or UI Tests. 
-* All necessary unit tests are written
+* Acceptance Criterias are fullfilled and covered with Integration, System or UI Tests if possible. 
+* All necessary unit tests are written, also positive and negative test cases
 * Documentation is updated
-* PR is review and approved
+* PR is review and approved by at least one other person

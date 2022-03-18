@@ -10,5 +10,12 @@ We use the frameworks that are listed afterwards to perform unit tests the best 
 ## Jasmine
 This is the standard framework to implement unit tests with Angular.
 
+## Cypress
+Cypress is a next generation front end testing tool built for the modern web. It allows UI-Testing and E2E-Testing.
+
 # Test execution
+## Jasmine
 For test execution you can change into the directory */PokeOneWeb/Frontend/pokeoneweb/* and execute the command `ng test`.
+
+## Cypress
+For test execution you can change into the directory */PokeOneWeb/Frontend/pokeoneweb/* either by using `ng e2e` or by first starting the frontent with `ng serve` and after `npx cypress run` to run it non-interactive or `npx cypress open` to run it interactive.

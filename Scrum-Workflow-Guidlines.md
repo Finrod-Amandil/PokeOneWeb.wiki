@@ -1,5 +1,6 @@
 # Definition of Ready
 When is a feature ready to be implemented
+* User story written
 * Acceptance Criterias are defined
 * Feature and Acceptance Criterias are understood by the whole team
 * Story points are estimated for the feature

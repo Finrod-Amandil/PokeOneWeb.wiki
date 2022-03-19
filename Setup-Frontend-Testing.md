@@ -19,3 +19,8 @@ For test execution you can change into the directory */PokeOneWeb/Frontend/pokeo
 
 ## Cypress
 For test execution you can change into the directory */PokeOneWeb/Frontend/pokeoneweb/* either by using `ng e2e` or by first starting the frontent with `ng serve` and after `npx cypress run` to run it non-interactive or `npx cypress open` to run it interactive.
+
+# Code Coverage
+Code coverage is the percentage of code which is covered by automated tests. In our case, we use Karma Coverage to see the code coverage in the frontend. To see our coverage, run:
+`ng test --no-watch --code-coverage`
+This creates a folder in the root folder called "coverage" in wich we find an "index.html". Open the file to get an overview of our code coverage.

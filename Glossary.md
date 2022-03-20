@@ -12,6 +12,7 @@ Every _Pokémon Species_ may have a pool of up to three different abilities whic
 * Hidden Ability (HA)
 
 All species have a primary ability, secondary and hidden ability may not be available for some species. If all those slots are available, primary and secondary ability have a chance of (about) 50% to appear on a wild Pokémon, while the Hidden Ability only has a chance of 1%.
+
 ![image](https://user-images.githubusercontent.com/11535974/159175452-70155c60-f102-4e3a-aa8a-0ad6826f53e5.png)
 
 The ability of a Pokémon may change when it evolves, if the evolved species has a different pool of abilities. The "slot" remains the same though, so if the Pokémon had the Hidden Ability prior to the volution, it will still have the Hidden Ability after the evolution.

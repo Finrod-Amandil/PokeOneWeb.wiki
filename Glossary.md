@@ -19,6 +19,9 @@ The ability of a Pokémon may change when it evolves, if the evolved species has
 
 ## B
 ### Bag Category
+Bag Categories are the categories with which the items in PokéOne are sorted in the inventory ("bag").
+
+![image](https://user-images.githubusercontent.com/11535974/159175878-fd9732f7-14e1-41e0-9ec9-1fd7ad38c0e9.png)
 
 ### Battle
 

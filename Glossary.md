@@ -110,6 +110,8 @@ This document will list the terms used to model and describe the domain upon whi
 ## T
 ### Time of Day
 
+### Trade
+
 ## U
 
 ## V

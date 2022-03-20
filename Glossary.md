@@ -13,6 +13,8 @@ This document will list the terms used to model and describe the domain upon whi
 
 ### Build
 
+### Buff
+
 ## C
 ### Currencies in PokéOne
 

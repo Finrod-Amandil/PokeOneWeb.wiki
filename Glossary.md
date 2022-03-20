@@ -4,7 +4,7 @@ This document will list the terms used to model and describe the domain upon whi
 ## A
 ### Ability
 Every _Pokémon_ has exactly one ability. An ability can have various effects during or outside of battles, such as raising or lowering stats, granting immunities, boosting attacks and many more.
-[[https://user-images.githubusercontent.com/11535974/159175238-91488a57-c389-49ed-9124-d1e7799baeed.png|width=100px]]
+![image](https://user-images.githubusercontent.com/11535974/159175238-91488a57-c389-49ed-9124-d1e7799baeed.png)
 
 Every _Pokémon Species_ may have a pool of up to three different abilities which are available to the Pokémon of that species. Once caught, an ability is permanent, which is why it is important to catch a specimen with the desired ability. The abilities of a Pokémon Species occupy three "slots":
 * Primary Ability

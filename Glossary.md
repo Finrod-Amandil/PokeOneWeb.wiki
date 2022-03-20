@@ -3,6 +3,17 @@ This document will list the terms used to model and describe the domain upon whi
 
 ## A
 ### Ability
+Every _Pokémon_ has exactly one ability. An ability can have various effects during or outside of battles, such as raising or lowering stats, granting immunities, boosting attacks and many more.
+![image](https://user-images.githubusercontent.com/11535974/159175238-91488a57-c389-49ed-9124-d1e7799baeed.png)
+
+Every _Pokémon Species_ may have a pool of up to three different abilities which are available to the Pokémon of that species. Once caught, an ability is permanent, which is why it is important to catch a specimen with the desired ability. The abilities of a Pokémon Species occupy three "slots":
+* Primary Ability
+* Secondary Ability
+* Hidden Ability (HA)
+All species have a primary ability, secondary and hidden ability may not be available for some species. If all those slots are available, primary and secondary ability have a chance of (about) 50% to appear on a wild Pokémon, while the Hidden Ability only has a chance of 1%.
+![image](https://user-images.githubusercontent.com/11535974/159175452-70155c60-f102-4e3a-aa8a-0ad6826f53e5.png)
+
+The ability of a Pokémon may change when it evolves, if the evolved species has a different pool of abilities. The "slot" remains the same though, so if the Pokémon had the Hidden Ability prior to the volution, it will still have the Hidden Ability after the evolution.
 
 ## B
 ### Bag Category

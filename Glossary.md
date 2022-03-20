@@ -7,6 +7,10 @@ This document will list the terms used to model and describe the domain upon whi
 ## B
 ### Bag Category
 
+### Base Stats
+
+### Boss
+
 ### Build
 
 ## C
@@ -15,20 +19,29 @@ This document will list the terms used to model and describe the domain upon whi
 ## D
 
 ## E
+### Effort Values (EV)
+
+### Egg
+
 ### Elemental Type
 
 ### Event
 
 ### Evolution
 
+### Experience
+
 ## F
 
 ## G
+### Generation
 
 ## H
 ### Hunting Configuration
 
 ## I
+### Individual Values (IV)
+
 ### Item
 
 ### Item Stat Boost
@@ -40,11 +53,15 @@ This document will list the terms used to model and describe the domain upon whi
 ## L
 ### Learnset
 
+### Level
+
 ### Location
 
 ### Location Group
 
 ## M
+### Mega Evolution, Mega Pokémon
+
 ### Move
 
 ### Move Damage Class
@@ -69,6 +86,10 @@ This document will list the terms used to model and describe the domain upon whi
 
 ### Pokémon, Pokémon Species, Pokémon Variety, Pokémon Form
 
+### PokéOne
+
+### PokéOneCommunity
+
 ### PvP Tier
 
 ## Q
@@ -81,6 +102,8 @@ This document will list the terms used to model and describe the domain upon whi
 ### Season
 
 ### Spawn
+
+### Stat
 
 ### Synchronize
 

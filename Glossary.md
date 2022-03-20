@@ -7,6 +7,8 @@ This document will list the terms used to model and describe the domain upon whi
 ## B
 ### Bag Category
 
+### Battle
+
 ### Base Stats
 
 ### Boss
@@ -82,6 +84,8 @@ This document will list the terms used to model and describe the domain upon whi
 ## O
 
 ## P
+### Party 
+
 ### Placed Item
 
 ### Player versus Entity (PvE)

@@ -34,6 +34,8 @@ Bag Categories are the categories with which the items in PokéOne are sorted in
 ### Buff
 
 ## C
+### Catching
+
 ### Currencies in PokéOne
 
 ## D

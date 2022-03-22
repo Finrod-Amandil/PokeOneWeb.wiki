@@ -15,7 +15,7 @@ All species have a primary ability, while secondary and hidden ability may not b
 
 ![image](https://user-images.githubusercontent.com/11535974/159175452-70155c60-f102-4e3a-aa8a-0ad6826f53e5.png)
 
-The ability of a Pokémon may change when it evolves, if the evolved species has a different pool of abilities. The "slot" remains the same though, so if the Pokémon had the Hidden Ability prior to the volution, it will still have the Hidden Ability after the evolution.
+The ability of a Pokémon may change when it evolves, if the evolved species has a different pool of abilities. The "slot" remains the same though, so if the Pokémon had the Hidden Ability prior to the evolution, it will still have the Hidden Ability after the evolution.
 
 ## B
 ### Bag Category

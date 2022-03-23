@@ -2,7 +2,7 @@
 _Unit tests are automated tests, which execute only a single method in a single class._
 Unit tests are being written for all C#- and TypeScript-Classes which are newly created during the project, or existing classes that are subject to major classes. Classes which existed before the start of the project are being covered with unit tests by the project owner.
 
-**Exempt **from unit tests are
+**Exempt** from unit tests are
 * Generated code (i.e. migrations and database snapshots)
 * POCOs (Plain old CLR objects which only contain properties)
 * Classes which are created solely to decouple dependencies for better testability of the dependant class (May be covered in integration tests).

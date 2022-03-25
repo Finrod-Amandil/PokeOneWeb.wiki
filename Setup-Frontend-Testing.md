@@ -22,5 +22,5 @@ For test execution you can change into the directory */PokeOneWeb/Frontend/pokeo
 
 # Code Coverage
 Code coverage is the percentage of code which is covered by automated tests. In our case, we use Karma Coverage to see the code coverage in the frontend. To see our coverage, run:
-`ng test --no-watch --code-coverage`
-This creates a folder in the root folder called "coverage" in wich we find an "index.html". Open the file to get an overview of our code coverage.
+`npm test`
+This creates a folder in the root folder called "coverage" in wich we find the file we need for sonar cloud.

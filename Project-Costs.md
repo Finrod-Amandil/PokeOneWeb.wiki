@@ -2,8 +2,9 @@ Below, all financial and material costs that are directly associated with the Po
 
 * GitHub Public Repository: Free
 * GitHub Actions: Free and unlimited for public repositories
+* **GitHub LFS data pack: .00 per month**
 * SonarCloud: Free for Open Source Projects
-* **OVH Virtual Private Server: €62.40 per year (€5.20 per month)**
+* **OVH Virtual Private Server: €5.20 per month**
 * Google Sheets API: Free
 * Visual Studio 2022 Community Edition: Free
 * Visual Studio Code: Free

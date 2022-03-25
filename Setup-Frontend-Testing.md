@@ -15,7 +15,7 @@ Cypress is a next generation front end testing tool built for the modern web. It
 
 # Test execution
 ## Jasmine
-For test execution you can change into the directory */PokeOneWeb/Frontend/pokeoneweb/* and execute the command `ng test`.
+For test execution you can change into the directory */PokeOneWeb/Frontend/pokeoneweb/* and execute the command `npm test`.
 
 ## Cypress
 For test execution you can change into the directory */PokeOneWeb/Frontend/pokeoneweb/* either by using `ng e2e` or by first starting the frontent with `ng serve` and after `npx cypress run` to run it non-interactive or `npx cypress open` to run it interactive.

@@ -1,4 +1,6 @@
-# {short title of solved problem and solution}
+# Technology Stack Choice
+<details>
+<summary>Show</summary>
 
 * Status: {proposed | rejected | accepted | deprecated | … | superseded by [ADR-0005](0005-example.md)} <!-- optional -->
 * Deciders: {list everyone involved in the decision} <!-- optional -->
@@ -70,10 +72,13 @@ Chosen option: "{option 1}", because {justification. e.g., only option, which me
 
 * {Link type} {Link to ADR} <!-- example: Refined by [ADR-0005](0005-example.md) -->
 * … <!-- numbers of links can vary -->
+</details>
 
-# {Template}
+# Template
 <details>
 <summary>Show</summary>
+
+# {short title of solved problem and solution}
 
 * Status: {proposed | rejected | accepted | deprecated | … | superseded by [ADR-0005](0005-example.md)} <!-- optional -->
 * Deciders: {list everyone involved in the decision} <!-- optional -->

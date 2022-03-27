@@ -1,3 +1,23 @@
+# Use JSON file based Backend
+
+<details>
+<summary>Show</summary>
+
+## Context and Problem Statement
+
+The idea was brought up, to use static JSON files as data store for the Web API which serves data to the Frontend.
+
+## Considered Options
+
+* Refactor backend to use JSON files for the read model instead of a database
+* Keep dedicated PokeOneWebReadModel database as data storage for frontend data
+
+## Decision Outcome
+
+Chosen option: Backend will be refactored to use JSON files, because data is very static and only rarely updated, but read often. This way, it is not necessary to load any data from a DB and transform it into matching JSON format on every request. The ReadModel update service will be refactored to output JSON files instead of a database.
+
+</details>
+
 # Template
 <details>
 <summary>Show</summary>

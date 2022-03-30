@@ -2,7 +2,7 @@
 The sole purpose of the backend testing is to unit test all classes which contain business logic.
 
 ## Naming Convention
-For each project, there is a separate test project. The reason for this is to strictly isolate all projects from each other. Within each test project, the structure of the folders and classes are the same as the projects that are tested. The rest of the naming conventions are leaned on the official [Microsoft](https://docs.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices#naming-your-tests) conventions.
+For each project, there is a separate test project. The reason for this is to strictly isolate all projects from each other. Within each test project, the structure of the folders and classes are the same as the projects that are tested. The rest of the naming conventions are leaned on the official [Microsoft](https://docs.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices#naming-your-tests) conventions. The methodology we use is `Arrange Act Assert`.
 
 ## Frameworks
 We use the frameworks that are listed afterward to perform unit tests the best way possible. Some of them are also used to improve the convenience while writing the tests.
@@ -17,4 +17,4 @@ The purpose of this framework is solely convenience. It enables us to auto-gener
 This framework is to improve the assertion in the test cases. It enables us to write more understandable asserts which will benefit us in the maintainability of our tests.
 
 ## Automation
-`tbd`
+The backend unit tests are automated in the build pipeline and will be executed as a quality assurance for the PRs and also when a build with a deployment step is started.

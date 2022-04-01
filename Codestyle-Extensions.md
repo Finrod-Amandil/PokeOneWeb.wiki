@@ -7,5 +7,5 @@
 * Settings will be loaded from CodeMaid.config
 
 ### StyleCop
-* Add NuGet Package StyleCop.Analyzers to all projects of the solution
+
 * Settings will be loaded from stylecop.json and StyleCop.ruleset

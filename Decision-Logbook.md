@@ -3,6 +3,8 @@
 <details>
 <summary>Show</summary>
 
+* Date: 2022-03-24
+
 ## Context and Problem Statement
 
 The idea was brought up, to use static JSON files as data store for the Web API which serves data to the Frontend.

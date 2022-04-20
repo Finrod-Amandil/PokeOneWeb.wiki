@@ -8,8 +8,12 @@ In the folder PokeOneWeb\PokeOneWeb\Frontend\pokeoneweb\src\assets a new directo
 Adjust the File _PokeOneWeb\PokeOneWeb\Frontend\pokeoneweb\src\environments\environment.ts_ as following:
 `
 export const environment = {
+
     production: false,
+
     // baseUrl: 'https://localhost:5001'
+
     baseUrl: './assets/resources'
+
 };
 `

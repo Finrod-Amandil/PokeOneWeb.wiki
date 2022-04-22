@@ -9,7 +9,6 @@ Adjust the File _PokeOneWeb\PokeOneWeb\Frontend\pokeoneweb\src\environments\envi
 ```
 export const environment = {
     production: false,
-    // baseUrl: 'https://localhost:5001'
-    baseUrl: './assets/resources'
+    baseUrl: 'http://localhost:4200/assets/resources'
 };
 ```

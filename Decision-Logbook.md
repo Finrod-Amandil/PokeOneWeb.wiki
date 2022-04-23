@@ -3,6 +3,7 @@
 <details>
 <summary>Show</summary>
 
+* Status: accepted
 * Date: 2022-03-24
 
 ## Context and Problem Statement
@@ -17,6 +18,29 @@ The idea was brought up, to use static JSON files as data store for the Web API 
 ## Decision Outcome
 
 Chosen option: Backend will be refactored to use JSON files, because data is very static and only rarely updated, but read often. This way, it is not necessary to load any data from a DB and transform it into matching JSON format on every request. The ReadModel update service will be refactored to output JSON files instead of a database.
+
+</details>
+
+# Number of deployment environments
+
+<details>
+<summary>Show</summary>
+
+* Status: accepted
+* Date: 2022-04-22
+
+## Context and Problem Statement
+
+The decision needed to be made, which and how many deployment environments there should be.
+
+## Considered Options
+
+* Two environments: Dev and Prod
+* Three environments: Dev, Stage and Prod
+
+## Decision Outcome
+
+Chosen option: Three environments (Dev, Stage, Prod) will be used. That way, dev can be used flexibly by the developers to try out things, while a stable Staging environment is available to allow testers to test the application on a more fixed version. The chosen webserver can easily host all three environments and the additional environment will not cause a lot of traffic that would influence the performance of the productive version.
 
 </details>
 

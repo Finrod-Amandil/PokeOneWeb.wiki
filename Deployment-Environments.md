@@ -14,6 +14,7 @@ The stage environment is used to present a new version of the application to the
 The prod environment holds the version of the application which is currently in use by the actual users of the application. It is only deployed to from the master branch and upon manual trigger.
 
 ## Versioning
-On all environments (except local) a version is displayed in the user interface which allows developers to determine the version of the code that is currently running. The version contains:
-* Build number (from GitHub Actions)
-* Build date
+On all environments (except local) a version is displayed in the user interface which allows developers to determine the version of the code that is currently running. The is structure of the version number is shown in the table below:
+| Github Actions Run Number | Separator | Github Actions Run Attempt | Separator | Date (Format: YYYY-MM-DD) |
+|---------------------------|-----------|----------------------------|-----------|---------------------------|
+|            1              |     .     |              1             |     .     |        1970-01-01         |

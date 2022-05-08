@@ -1,22 +1,18 @@
 # Context
-![structurizr-PokeOneWeb-SystemContext](https://user-images.githubusercontent.com/11535974/160381114-cb1570f6-92d9-4d0f-aed5-1ed768d39d1a.png)
-![structurizr-PokeOneWeb-SystemContext-key](https://user-images.githubusercontent.com/11535974/160381138-bc3ea656-33cb-471a-97e1-2701a8b99844.png)
+![structurizr-PokeOneWeb-SystemContext](https://user-images.githubusercontent.com/11535974/167306930-560fbb34-ff3c-44e3-85c0-fa92c839cdab.png)
+![structurizr-PokeOneWeb-SystemContext-key](https://user-images.githubusercontent.com/11535974/167306931-b7071868-7eb8-4c59-bfe1-aa3746caa65d.png)
 
 # Containers
 ## PokeOneWeb
-![structurizr-PokeOneWeb-Container](https://user-images.githubusercontent.com/11535974/160381212-0aa34f0c-df2c-4e76-8657-ca95b777ae6e.png)
-![structurizr-PokeOneWeb-Container-key](https://user-images.githubusercontent.com/11535974/160381219-ea7c53f3-d801-4b8a-b77c-85507eda092b.png)
+![structurizr-PokeOneWeb-Container](https://user-images.githubusercontent.com/11535974/167306952-6c316d1e-e4de-4f49-8fd5-ad4df9bd5d29.png)
+![structurizr-PokeOneWeb-Container-key](https://user-images.githubusercontent.com/11535974/167306954-87227a97-2755-4417-95b9-20b2ef64dbc1.png)
 
 # Components
 ## Web Application Frontend
-![structurizr-PokeOneWeb-WebApplicationFrontend-Component](https://user-images.githubusercontent.com/11535974/160381367-db6d5bf4-aa9c-4f9d-b0f9-051258861493.png)
-![structurizr-PokeOneWeb-WebApplicationFrontend-Component-key](https://user-images.githubusercontent.com/11535974/160381372-e91d3608-f82a-45a0-8605-11d772b62d95.png)
-
-## Web Application API (Backend)
-![structurizr-PokeOneWeb-WebApplicationAPIBackend-Component](https://user-images.githubusercontent.com/11535974/160381454-d22aa8df-6aae-460b-973d-c693e3662b1f.png)
-![structurizr-PokeOneWeb-WebApplicationAPIBackend-Component-key](https://user-images.githubusercontent.com/11535974/160381463-5d4b0f8f-b410-452c-87d5-9a99dd9251bf.png)
+![structurizr-PokeOneWeb-WebApplicationFrontend-Component](https://user-images.githubusercontent.com/11535974/167306959-0e2f3629-dfa3-44bc-a936-532887e5eb16.png)
+![structurizr-PokeOneWeb-WebApplicationFrontend-Component-key](https://user-images.githubusercontent.com/11535974/167306961-39d56255-3901-4b77-a6b9-21fdc63c3125.png)
 
 ## Update Service
-![structurizr-PokeOneWeb-UpdateService-Component](https://user-images.githubusercontent.com/11535974/160381500-645d24aa-10c9-4cf2-9bd0-3e1bc1aaa3e1.png)
-![structurizr-PokeOneWeb-UpdateService-Component-key](https://user-images.githubusercontent.com/11535974/160381516-a1626481-0b0b-4559-99de-b8e543665d97.png)
+![structurizr-PokeOneWeb-UpdateService-Component](https://user-images.githubusercontent.com/11535974/167306968-ba04cacd-6acf-426f-a0c2-ca92c408b6ed.png)
+![structurizr-PokeOneWeb-UpdateService-Component-key](https://user-images.githubusercontent.com/11535974/167306971-83b65bf9-117b-4c60-bd2a-902bef904623.png)
 

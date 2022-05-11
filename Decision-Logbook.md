@@ -44,6 +44,16 @@ Chosen option: Three environments (Dev, Stage, Prod) will be used. That way, dev
 
 </details>
 
+
+
+# URL Routing Structure
+<details>
+<summary>Show</summary>
+
+</details>
+
+
+
 # Template
 <details>
 <summary>Show</summary>

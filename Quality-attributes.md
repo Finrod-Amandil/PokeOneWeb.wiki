@@ -8,7 +8,7 @@ The website has no strict availability targets
 The "Unofficial PokéOne Guide" is an open source project and can be extended with permission of the software owner
 
 # Internationalization
-All information and user interfaces will be in English. 
+All information and user interfaces are in English. 
 
 # Browser Compatibility
 The website should be working on following browsers:

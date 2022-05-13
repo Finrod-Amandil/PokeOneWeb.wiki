@@ -1,1 +1,2 @@
-hallo test
+# Technische Dokumentation
+[Home](/Finrod-Amandil/PokeOneWeb/wiki)

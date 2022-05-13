@@ -9,9 +9,9 @@
 - [Home](/Finrod-Amandil/PokeOneWeb/wiki/Home) of the Wiki
 - [Project-Vision](/Finrod-Amandil/PokeOneWeb/wiki/Project-Vision)
 - [Project-Costs](/Finrod-Amandil/PokeOneWeb/wiki/Project-Costs)
-- [Glossary](/Finrod-Amandil/PokeOneWeb/wiki/Glossary)
-- [Branch-Model](/Finrod-Amandil/PokeOneWeb/wiki/Branch-Model)
 - [Scrum-Workflow-Guidelines](/Finrod-Amandil/PokeOneWeb/wiki/Scrum-Workflow-Guidelines)
+- [Branch-Model](/Finrod-Amandil/PokeOneWeb/wiki/Branch-Model)
+- [Glossary](/Finrod-Amandil/PokeOneWeb/wiki/Glossary)
 
 ## Technical Documentation
 

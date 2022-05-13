@@ -1,2 +1,2 @@
-©PokeOneWeb date: "`r format(Sys.time(), '%Y')`"
+©PokeOneWeb `r format(Sys.time(), '%Y')`
 

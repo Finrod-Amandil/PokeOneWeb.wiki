@@ -11,18 +11,25 @@
 - [Project-Costs](/Finrod-Amandil/PokeOneWeb/wiki/Project-Costs)
 - [Context](/Finrod-Amandil/PokeOneWeb/wiki/Context)
 - [Functional Overview](/Finrod-Amandil/PokeOneWeb/wiki/Functional%20Overview)
+- [Technology-Stack](/Finrod-Amandil/PokeOneWeb/wiki/Technology-Stack)
 - [Glossary](/Finrod-Amandil/PokeOneWeb/wiki/Glossary)
 - [Branch-Model](/Finrod-Amandil/PokeOneWeb/wiki/Branch-Model)
 - [Decision-Logbook](/Finrod-Amandil/PokeOneWeb/wiki/Decision-Logbook)
-- [Context](/Finrod-Amandil/PokeOneWeb/wiki/Context)
-- [Context](/Finrod-Amandil/PokeOneWeb/wiki/Context)
+- [Application-Architecture](/Finrod-Amandil/PokeOneWeb/wiki/Application-Architecture)
+- [Scrum-Workflow-Guidelines](/Finrod-Amandil/PokeOneWeb/wiki/Scrum-Workflow-Guidelines)
+
+# Deployment Setup
+
+- [Setup-CI-CD](/Finrod-Amandil/PokeOneWeb/wiki/Setup-CI-CD)
+- [Setup-Virtual-Machine](/Finrod-Amandil/PokeOneWeb/wiki/Setup-Virtual-Machine)
 
 # Development Setup
 
-- [Context](/Finrod-Amandil/PokeOneWeb/wiki/Context)
-- [Context](/Finrod-Amandil/PokeOneWeb/wiki/Context)
+- [Codestyle-Extensions](/Finrod-Amandil/PokeOneWeb/wiki/Codestyle-Extensions)
+- [Setup-Local-JSON-Files](/Finrod-Amandil/PokeOneWeb/wiki/Setup-Local-JSON-Files)
 
 ### Testing
 
+- [Testing-Concept](/Finrod-Amandil/PokeOneWeb/wiki/Testing-Concept)
 - [Setup-Frontend-Testing](/Finrod-Amandil/PokeOneWeb/wiki/Setup-Frontend-Testing)
 - [Setup-Backend-Testing](/Finrod-Amandil/PokeOneWeb/wiki/Setup-Backend-Testing)

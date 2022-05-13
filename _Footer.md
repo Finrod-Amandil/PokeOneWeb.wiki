@@ -1,2 +1,2 @@
-©PokeOneWeb `r format(Sys.time(), '%Y')`
+©PokeOneWeb {{ .Now.Year }}
 

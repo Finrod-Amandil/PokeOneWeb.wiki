@@ -20,7 +20,9 @@
 
 # Deployment Setup
 
+- [Deployment Enviroments](/Finrod-Amandil/PokeOneWeb/wiki/Deployment%20Enviroments)
 - [Setup-CI-CD](/Finrod-Amandil/PokeOneWeb/wiki/Setup-CI-CD)
+- [Setup-Static-Code-Analysis](/Finrod-Amandil/PokeOneWeb/wiki/Setup-Static-Code-Analysis)
 - [Setup-Virtual-Machine](/Finrod-Amandil/PokeOneWeb/wiki/Setup-Virtual-Machine)
 
 # Development Setup

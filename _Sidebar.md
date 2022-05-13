@@ -9,23 +9,26 @@
 - [Home](/Finrod-Amandil/PokeOneWeb/wiki/Home) of the Wiki
 - [Project-Vision](/Finrod-Amandil/PokeOneWeb/wiki/Project-Vision)
 - [Project-Costs](/Finrod-Amandil/PokeOneWeb/wiki/Project-Costs)
-- [Context](/Finrod-Amandil/PokeOneWeb/wiki/Context)
-- [Functional Overview](/Finrod-Amandil/PokeOneWeb/wiki/Functional%20Overview)
-- [Technology-Stack](/Finrod-Amandil/PokeOneWeb/wiki/Technology-Stack)
 - [Glossary](/Finrod-Amandil/PokeOneWeb/wiki/Glossary)
 - [Branch-Model](/Finrod-Amandil/PokeOneWeb/wiki/Branch-Model)
-- [Decision-Logbook](/Finrod-Amandil/PokeOneWeb/wiki/Decision-Logbook)
-- [Application-Architecture](/Finrod-Amandil/PokeOneWeb/wiki/Application-Architecture)
 - [Scrum-Workflow-Guidelines](/Finrod-Amandil/PokeOneWeb/wiki/Scrum-Workflow-Guidelines)
 
-# Deployment Setup
+## Technical Documentation
+
+- [Application-Architecture](/Finrod-Amandil/PokeOneWeb/wiki/Application-Architecture)
+- [Technology-Stack](/Finrod-Amandil/PokeOneWeb/wiki/Technology-Stack)
+- [Context](/Finrod-Amandil/PokeOneWeb/wiki/Context)
+- [Functional Overview](/Finrod-Amandil/PokeOneWeb/wiki/Functional%20Overview)
+- [Decision-Logbook](/Finrod-Amandil/PokeOneWeb/wiki/Decision-Logbook)
+
+## Deployment Setup
 
 - [Deployment Enviroments](/Finrod-Amandil/PokeOneWeb/wiki/Deployment%20Enviroments)
 - [Setup-CI-CD](/Finrod-Amandil/PokeOneWeb/wiki/Setup-CI-CD)
 - [Setup-Static-Code-Analysis](/Finrod-Amandil/PokeOneWeb/wiki/Setup-Static-Code-Analysis)
 - [Setup-Virtual-Machine](/Finrod-Amandil/PokeOneWeb/wiki/Setup-Virtual-Machine)
 
-# Development Setup
+## Development Setup
 
 - [Codestyle-Extensions](/Finrod-Amandil/PokeOneWeb/wiki/Codestyle-Extensions)
 - [Setup-Local-JSON-Files](/Finrod-Amandil/PokeOneWeb/wiki/Setup-Local-JSON-Files)

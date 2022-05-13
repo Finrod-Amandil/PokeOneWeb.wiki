@@ -1,2 +1,2 @@
 # Technische Dokumentation
-[Home](/Finrod-Amandil/PokeOneWeb/wiki)
+[Home](/Finrod-Amandil/PokeOneWeb/wiki/Home)

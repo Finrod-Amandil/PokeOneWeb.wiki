@@ -1,4 +1,7 @@
-# Use JSON file based Backend
+# General Information
+To strenghten our decisions on a specific option we used for each decision a decision matrix with weighted criterias. For each option we gave a value between one and ten on every criteria to reach a score for the respective option. Therefore we have reached a technical value for each option.
+
+# Use JSON file based Backend 
 
 <details>
 <summary>Show</summary>
@@ -11,13 +14,24 @@
 The idea was brought up, to use static JSON files as data store for the Web API which serves data to the Frontend.
 
 ## Considered Options
+### Option 1: Refactor backend to use JSON files 
+Implement a process that outputs all necessary data for the frontend to operate. With this process a lot of backend logic can be eliminated due to the fact, that no dedicated API is necessary anymore. However an additional process has to be implemented to generate the JSON files.
 
-* Refactor backend to use JSON files for the read model instead of a database
-* Keep dedicated PokeOneWebReadModel database as data storage for frontend data
+### Option 2: Keep dedicated Backend as API
+Stick with the current implementation of the API and keep a dedicated backend as well as a database for provide the data to the frontend. This is more ressource intensive than the first option but not bound to a complete refactoring of this component.
 
 ## Decision Outcome
 
 Chosen option: Backend will be refactored to use JSON files, because data is very static and only rarely updated, but read often. This way, it is not necessary to load any data from a DB and transform it into matching JSON format on every request. The ReadModel update service will be refactored to output JSON files instead of a database.
+
+### Decision Matrix
+| Criteria       | Weighting | Option 1 | Option 2 |
+|----------------|-----------|----------|----------|
+| Performance    | 30%       | 8        | 6        |
+| Maintainablity | 40%       | 10       | 10       |
+| Simplicity     | 20%       | 9        | 8        |
+| Memory usage   | 10%       | 7        | 5        |
+| Score          | 100%      | 8.9      | 7.9      |
 
 </details>
 

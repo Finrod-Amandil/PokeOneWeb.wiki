@@ -1,6 +1,8 @@
+<div align="center">
 <a href="https://github.com/Finrod-Amandil/PokeOneWeb">
-    <img src="/Finrod-Amandil/PokeOneWeb/raw/development/Documentation/logo.png" alt="Logo" width="80" height="80">
+    <img src="/Finrod-Amandil/PokeOneWeb/raw/development/Documentation/logo.png" alt="Logo" width="120" height="120">
 </a>
+</div>
 
 # PokeOneWeb Wiki
 * [Home](/Finrod-Amandil/PokeOneWeb/wiki/Home)

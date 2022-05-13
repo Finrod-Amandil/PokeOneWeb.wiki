@@ -8,6 +8,7 @@ To strengthen our decisions on a specific option we used for each decision a dec
 
 * Status: accepted
 * Date: 2022-03-24
+* Deciders: {list everyone involved in the decision} <!-- optional -->
 
 ## Context and Problem Statement
 

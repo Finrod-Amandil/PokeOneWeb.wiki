@@ -19,6 +19,7 @@
 - [Technology-Stack](/Finrod-Amandil/PokeOneWeb/wiki/Technology-Stack)
 - [Context](/Finrod-Amandil/PokeOneWeb/wiki/Context)
 - [Functional Overview](/Finrod-Amandil/PokeOneWeb/wiki/Functional%20Overview)
+- [Testing-Concept](/Finrod-Amandil/PokeOneWeb/wiki/Testing-Concept)
 - [Decision-Logbook](/Finrod-Amandil/PokeOneWeb/wiki/Decision-Logbook)
 
 ## Deployment Setup
@@ -32,6 +33,6 @@
 
 - [Codestyle-Extensions](/Finrod-Amandil/PokeOneWeb/wiki/Codestyle-Extensions)
 - [Setup-Local-JSON-Files](/Finrod-Amandil/PokeOneWeb/wiki/Setup-Local-JSON-Files)
-- [Testing-Concept](/Finrod-Amandil/PokeOneWeb/wiki/Testing-Concept)
-  * [Setup-Frontend-Testing](/Finrod-Amandil/PokeOneWeb/wiki/Setup-Frontend-Testing)
-  * [Setup-Backend-Testing](/Finrod-Amandil/PokeOneWeb/wiki/Setup-Backend-Testing)
+- Testing
+  - [Setup-Frontend-Testing](/Finrod-Amandil/PokeOneWeb/wiki/Setup-Frontend-Testing)
+  - [Setup-Backend-Testing](/Finrod-Amandil/PokeOneWeb/wiki/Setup-Backend-Testing)

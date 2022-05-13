@@ -1,2 +1,1 @@
-©PokeOneWeb {{ .Now.Year }}
-
+©PokeOneWeb 2022

@@ -1,5 +1,5 @@
 # General Information
-To strenghten our decisions on a specific option we used for each decision a decision matrix with weighted criterias. For each option we gave a value between one and ten on every criteria to reach a score for the respective option. Therefore we have reached a technical value for each option.
+To strengthen our decisions on a specific option we used for each decision a decision matrix with weighted criterias. For each option we gave a value between one and ten on every criteria to reach a score for the respective option. Therefore we have reached a technical value for each option.
 
 # Use JSON file based Backend 
 

@@ -4,6 +4,7 @@
 * [CSS](https://www.w3.org/Style/CSS/)
 * [Angular](https://angular.io/)
 * [Jasmine](https://jasmine.github.io/)
+* [Cypress](https://www.cypress.io/)
 
 # Backend
 * [MSSQL](https://www.microsoft.com/de-de/sql-server/)

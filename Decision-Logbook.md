@@ -22,7 +22,7 @@ Stick with the current implementation of the API and keep a dedicated backend as
 
 ## Decision Outcome
 
-Chosen option: Backend will be refactored to use JSON files, because data is very static and only rarely updated, but read often. This way, it is not necessary to load any data from a DB and transform it into matching JSON format on every request. The ReadModel update service will be refactored to output JSON files instead of a database.
+We have decided to stick with option 1. The backend will be refactored to use JSON files, because the data is very static and only rarely updated, but read often. This way, it is not necessary to load any data from a DB and transform it into matching JSON format on every request. The ReadModel update service will be refactored to output JSON files instead of a database.
 
 ### Decision Matrix
 | Criteria       | Weighting | Option 1 | Option 2 |

@@ -34,7 +34,7 @@
 - [Operation Support](/Finrod-Amandil/PokeOneWeb/wiki/Operation%20Support)
 - [Decision-Logbook](/Finrod-Amandil/PokeOneWeb/wiki/Decision-Logbook)
 
-## Development Setup
+## Developer Setup
 
 - [Codestyle-Extensions](/Finrod-Amandil/PokeOneWeb/wiki/Codestyle-Extensions)
 - [Setup-Local-JSON-Files](/Finrod-Amandil/PokeOneWeb/wiki/Setup-Local-JSON-Files)

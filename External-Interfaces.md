@@ -1,1 +1,1 @@
-All the data which is needed for the PokeOne Guide is collected and maintained in a google spreadsheet. This data is regularly (once each night) exported to JSON Files wich this project uses.
+All the data which is needed for the PokeOne Guide is collected and maintained in a google spreadsheet. This data is regularly (once each night) exported to JSON Files, which this project uses.

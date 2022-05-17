@@ -1,0 +1,1 @@
+Since this project doesn't have a proper budget or sponsor, this project uses as much open source as possible. If there is no free option, cheap alternatives are used.

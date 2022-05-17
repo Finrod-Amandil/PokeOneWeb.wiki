@@ -1,3 +1,3 @@
 The frontend of the application is built in Angular which means everything is component-based. This gives great reusability and helps reduce code duplication.
 The backend of the application is built on the principles of REST. This gives a clear structure to where and how to get and change data.
-For a look at the testing principles take a look at our [testing concept](https://github.com/Finrod-Amandil/PokeOneWeb/wiki/Testing-Concept)
+For a look at the testing principles take a look at our [testing concept](https://github.com/Finrod-Amandil/PokeOneWeb/wiki/Testing-Concept).

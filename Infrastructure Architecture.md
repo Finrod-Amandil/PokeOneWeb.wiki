@@ -1,6 +1,9 @@
+# Infrastructure Overview
+
 # Virtual Machine Setup
 
 ### Installation and configuration
+
 ```shell
 # Passwort ändern von Linuxuser
 passwd
@@ -17,7 +20,7 @@ sudo apt install apache2
 sudo a2enmod rewrite
 sudo a2enmod proxy
 sudo a2enmod proxy_html
-sudo a2enmod proxy_http 
+sudo a2enmod proxy_http
 
 # Install certbot (for Let's Encrypt certificates)
 sudo snap install core; sudo snap refresh core
@@ -49,6 +52,7 @@ sudo apt-get update; \
 ```
 
 ### Configure apache2
+
 ```
 <VirtualHost *:443>
         ...
@@ -76,7 +80,9 @@ sudo apt-get update; \
 ```
 
 ### Configure PokeOneWeb.Api Service
+
 #### /etc/systemd/system/p1backend.service
+
 ```
 [Unit]
 Description=PokeOneWeb.Api
@@ -99,6 +105,7 @@ WantedBy=multi-user.target
 ```
 
 #### /etc/PokeOneWeb.Api/.env
+
 **NOTE:** _This file contains sensitive data -> access permissions should be correctly set, e.g. 400_
 
 ```
@@ -107,6 +114,7 @@ ConnectionStrings__ReadModelConnection=Data Source=localhost,1433;Database=PokeO
 ```
 
 #### Enable and start service
+
 ```
 sudo useradd -r -s /sbin/nologin p1backend
 sudo systemctl enable p1backend

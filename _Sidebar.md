@@ -25,10 +25,9 @@
 - [Application-Architecture](/Finrod-Amandil/PokeOneWeb/wiki/Application-Architecture)
 - [External Interfaces](/Finrod-Amandil/PokeOneWeb/wiki/External%20Interfaces)
 - [Data](/Finrod-Amandil/PokeOneWeb/wiki/Data)
-- Infrastructure Architecture
-  - [Deployment Enviroments](/Finrod-Amandil/PokeOneWeb/wiki/Deployment-Environments)
-  - [Setup-Virtual-Machine](/Finrod-Amandil/PokeOneWeb/wiki/Setup-Virtual-Machine)
+- [Infrastructure Architecture](/Finrod-Amandil/PokeOneWeb/wiki/Infrastructure%20Architecture)
 - Deployment
+  - [Deployment Enviroments](/Finrod-Amandil/PokeOneWeb/wiki/Deployment-Environments)
   - [Setup-CI-CD](/Finrod-Amandil/PokeOneWeb/wiki/Setup-CI-CD)
   - [Setup-Static-Code-Analysis](/Finrod-Amandil/PokeOneWeb/wiki/Setup-Static-Code-Analysis)
 - [Operation Support](/Finrod-Amandil/PokeOneWeb/wiki/Operation%20Support)

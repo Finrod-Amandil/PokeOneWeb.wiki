@@ -1,3 +1,3 @@
 The application relies on data that is stored in a Google Spreadsheet. From this spreadsheet, JSON files are generated once a day to keep traffic on the frontend low. All the needed JSON files are zipped and stored on the webserver. This procedure keeps the data loaded low, at around 15MB, and brings the advantage of Google's built-in backup system.
 To get a feel for the data model, take a look at the [data model](https://drive.google.com/file/d/1EZvPFxBAjFlZdMryaAvuCxKtvzXj5h_s/view?usp=sharing).
-Ownership of the data lies with Severin Zahler.
+Ownership of the data lies with product owner.

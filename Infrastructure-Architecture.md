@@ -1,6 +1,6 @@
 # Infrastructure Overview
 ![Infrastructure_Diagram drawio](https://user-images.githubusercontent.com/61281321/169212108-f5d2ce6c-73a1-4e8d-9e73-c12acfb771ee.png)
-Die Webseiten für Dev-, Stage- und Produktivumgebung werden alle auf dem gleichen virtuellen Server betrieben. Es wird ein Apache HTTP Server verwendet, für welchen eine Konfiguration mit mehreren Vhosts aufgebaut wurde um die verschiedenen Deployment-Environments abzubilden.
+The websites for Dev-, Stage- and Prod-environment all run on the same virtual server hosted by OVH. An Apache HTTP server is being used to configure the Deployment-Environments in separate virtual hosts.
 
 # Virtual Machine Setup
 

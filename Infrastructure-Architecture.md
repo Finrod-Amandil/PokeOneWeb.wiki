@@ -100,7 +100,6 @@ SyslogIdentifier=p1backend
 User=p1backend
 Environment=ASPNETCORE_ENVIRONMENT=Production
 Environment=DOTNET_PRINT_TELEMETRY_MESSAGE=false
-EnvironmentFile=/etc/PokeOneWeb.Api/.env
 
 [Install]
 WantedBy=multi-user.target
@@ -122,4 +121,46 @@ sudo useradd -r -s /sbin/nologin p1backend
 sudo systemctl enable p1backend
 sudo systemctl start p1backend
 sudo systemctl status p1backend
+```
+
+### Configure PokeOneWeb.DataSync Service
+
+#### /etc/systemd/system/p1datasync.service
+```
+[Unit]
+Description=PokeOneWeb.DataSync
+
+[Service]
+WorkingDirectory=/opt/PokeOneWeb.DataSync
+ExecStart=/bin/bash /etc/PokeOneWeb.DataSync/datasync.sh
+RemainAfterExit=false
+Type=oneshot
+SyslogIdentifier=p1datasync
+User=ubuntu
+Group=ubuntu
+Environment=DOTNET_PRINT_TELEMETRY_MESSAGE=false
+
+[Install]
+WantedBy=multi-user.target
+```
+
+#### /etc/PokeOneWeb.DataSync/datasync.sh
+```
+#!/bin/bash
+#logs can be read using "journalctl -t p1datasync"
+echo "Starting datasync" | systemd-cat -p info -t p1datasync
+cd /opt/PokeOneWeb.DataSync/
+/bin/bash -c "/opt/PokeOneWeb.DataSync/PokeOneWeb.DataSync" | systemd-cat -p info -t p1datasync > /dev/null 2>&1
+
+retVal=${PIPESTATUS[0]}
+if [ $retVal -eq 0 ]; then
+        sudo chmod 660 -R /opt/PokeOneWeb.Resources/
+        sudo rm -rf /opt/PokeOneWeb.Resources/*
+        sudo yes | sudo cp -rf /opt/PokeOneWeb.DataSync/resources/* /opt/PokeOneWeb.Resources/
+        sudo chmod 555 -R /opt/PokeOneWeb.Resources/
+        find /opt/PokeOneWeb.Resources/ -type f | sudo xargs chmod 444
+        echo "files copied to the Resources Folder." | systemd-cat -p info -t p1datasync
+else
+        echo "Sync failed with returnvalue $retVal, no new files where copied to the Resources Folder" | systemd-cat -p warning -t p1datasync
+fi
 ```

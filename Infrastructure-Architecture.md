@@ -105,15 +105,6 @@ Environment=DOTNET_PRINT_TELEMETRY_MESSAGE=false
 WantedBy=multi-user.target
 ```
 
-#### /etc/PokeOneWeb.Api/.env
-
-**NOTE:** _This file contains sensitive data -> access permissions should be correctly set, e.g. 400_
-
-```
-ConnectionStrings__DefaultConnection=Data Source=localhost,1433;Database=PokeOneWeb;MultipleActiveResultSets=true;User Id=p1backend;Password=xxxx;
-ConnectionStrings__ReadModelConnection=Data Source=localhost,1433;Database=PokeOneWebReadModel;MultipleActiveResultSets=true;User Id=p1backend;Password=xxxx;
-```
-
 #### Enable and start service
 
 ```
@@ -163,4 +154,13 @@ if [ $retVal -eq 0 ]; then
 else
         echo "Sync failed with returnvalue $retVal, no new files where copied to the Resources Folder" | systemd-cat -p warning -t p1datasync
 fi
+```
+
+#### Enable and start datasync service
+
+```
+sudo systemctl enable p1datasync.timer
+sudo systemctl start p1datasync.timer
+#if wanted the sync can be run manually before it is run by the timer
+sudo systemctl start p1datasync.service
 ```

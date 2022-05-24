@@ -136,7 +136,7 @@ Environment=DOTNET_PRINT_TELEMETRY_MESSAGE=false
 WantedBy=multi-user.target
 ```
 
-#### /etc/systemd/system/p1datasync.service
+#### /etc/systemd/system/p1datasync.timer
 ```
 [Timer]
 OnCalendar=daily

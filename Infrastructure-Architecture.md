@@ -1,5 +1,6 @@
 # Infrastructure Overview
 ![Infrastructure_Diagram](https://user-images.githubusercontent.com/61281321/169214595-67ff0924-3620-4259-8e1e-9e0968cbc338.jpg)
+
 The websites for Dev-, Stage- and Prod-environment all run on the same virtual server hosted by OVH. An Apache HTTP server is being used to configure the Deployment-Environments in separate virtual hosts. The deployment of new versions from GitHub happens automatically or triggered by an administrator via GitHub Acitons.
 
 # Virtual Machine Setup

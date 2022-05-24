@@ -135,6 +135,13 @@ Environment=DOTNET_PRINT_TELEMETRY_MESSAGE=false
 WantedBy=multi-user.target
 ```
 
+#### /etc/systemd/system/p1datasync.service
+```
+[Timer]
+OnCalendar=daily
+Persistent=true
+```
+
 #### /etc/PokeOneWeb.DataSync/datasync.sh
 ```
 #!/bin/bash

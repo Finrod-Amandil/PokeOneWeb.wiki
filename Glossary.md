@@ -185,33 +185,55 @@ A **Pokémon** is one single specific instance of a **Pokémon Species**. You ma
 Note that in other sources the term "Pokémon Form" is usually used for both Forms and Varieties as used here.
 
 ### PokéOne
+PokéOne is a fan-made Pokémon game. It launched in 2018 and has been constantly expanded and improved since then. The game is a multiplayer-enabled remaked and extension of the original Pokémon Video Games.
 
-### PokéOneCommunity
+### PokéOne Community
+PokéOne Community is a group of players that host a website about PokéOne and organizes many ingame-events. Their focus is on community-related topics and events.
 
 ### PvP Tier
+When composing teams for use in player-vs-player battles, The available Pokémon are ranked by their usefulness and viability for such matches. Typically, one or more tier systems are used for this, where every Pokémon is assigned one or multiple PvP-Tiers.
 
 ## Q
 ### Quest
+A quest is a task in PokéOne, that when completed usually yields a rewards in money, experience and/or items. Quests can be part of the main story, some side story or small individual and/or repeatable tasks.
 
 ## R
 ### Region
+The PokéOne ingame world is separated into multiple regions, which are then again separated into locations. Those regions which are remakes of the original Pokémon games are usually considered "main" regions. Other, PokéOne-invented regions are usually labelled as "side" regions. Areas, which are only accessible during events, are called "event" regions.
 
 ## S
 ### Season
+In PokéOne, seasons (spring, summer, autumn, winter) occur. The current ingame season influences the availability of some Pokémon spawns, quest availabilities and some areas are only accessible during certain seasons. Furthermore, depending on the season, the various phases of an ingame day (morning, day, evening, night) are longer or shorter, and start and end at different ingame times. Ingame seasons are approximately 5 times shorter than "real" seasons and last for a few weeks each.
 
 ### Spawn
+A spawn describes a way to obtain a Pokémon. The typical spawns are wild Pokémon where a certain species may spawn in a certain location through a specific method at a certain time and season with a certain rarity. Atypical ways to obtain Pokémon such as Fossil revival, NPC gifts, static encounters and so on, are also modeled as spawns.
 
-### Stat
+### Stats
+The stats of a Pokémon describe how well it performs during battles. Every Pokémon has a value in six stats: Hitpoints, (Physical) Attack, (Physical) Defense, Special Attack, Special Defense and Speed. The attack and defense stats determine how much damage the Pokémon deals or takes when physical or special damaging moves are used. Hitpoints define how much damage the Pokémon may take until it faints. Speed determines which Pokémon moves first during a turn.
+
+The actual stats that are applied in battle are calculated from multiple components:
+- Base stats (depends on species)
+- Individual Values (determined randomly)
+- Effort Values (can be trained by defeating certain Pokémon)
+- Nature (boosts one stat, decreases one stat)
+- Ability effects
+- Item effects,
+- Stat modifiers (from moves and abilities during battle)
+- Field boosts (from moves and abilities, affecting multiple Pokémon)
+
+The stats scale with the level of the Pokémon.
 
 ### Synchronize
+Synchronize is an ability which is of special significance as it often plays an important role when catching Pokémon. If a Pokémon with the ability Synchronize is at the top of the team, a wild Pokémon has a 52% chance to have the same nature as the Synchronize Pokémon, instead of the 4% if natures would be random. This can be used to get a Pokémon with the desired nature much more easily.
 
 ## T
 ### Time of Day
+An ingame day is split into morning, day, evening and night. The time of day influences some spawns and a few quests. The ingame times of day start and end at certain hours, which depend on the current ingame season. As ingame time is 5 times faster than real time, all times of day occur multiple time per real day and last for 1-2 hours each.
 
 ### Trade
+In PokéOne, Pokémon, items and money (Poké Dollars) can be traded with other players. A trade chat or the discord channel is usually used to find trading partners.
 
 ## U
-### Unofficial PokéOne Guide
 
 ## V
 

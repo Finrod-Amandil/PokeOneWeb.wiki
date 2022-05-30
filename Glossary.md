@@ -163,12 +163,26 @@ A human-like or Pokémon character that can be interacted with that is not contr
 In PokéOne, up to three players can form a spontaneous team, called a Party. Whenever any of these players encounter a wild Pokémon, all other players of the party will also enter the same battle, resulting in a triple battle against three wild Pokémon. A party may also tackle NPC and boss battles together, given the battle is unlocked/available for all players. Some battles are party-locked and unable to party on.
 
 ### Placed Item
+A Placed Item is a concrete instance of an item which can be picked up in a specific location. Note that the entity "Item" denotes the **types** of items there are, while placed items are single **instances** of items, along with information about where to find them.
 
 ### Player versus Entity (PvE)
+PvE is a type of battle, where the player fights against a computer-controlled entity such as NPC trainers, wild Pokémon and bosses.
 
 ### Player versus Player (PvP)
+PvP battles are fought between two "real" human players.
 
 ### Pokémon, Pokémon Species, Pokémon Variety, Pokémon Form
+The terms "Pokémon" and "Pokémon Species" are often used interchangeably. Within the project PokeOneWeb, these two terms are explicitly and consistently used for different things. The terms (Pokémon) Variety and (Pokémon) Form are terms introduced to best model the complex system of how some Pokémon Species contain multiple different kinds of Pokémon.
+
+A **Pokémon Species** designates a type of Pokémon. The Pokémon Species are defined as the entries found in the Pokédex (Pokémon Index), an ingame tool that offers information about the different types of Pokémon.
+
+A **Pokémon** is one single specific instance of a **Pokémon Species**. You may can catch infinitely many Pokémon of the same species.
+
+**Pokémon Varieties** can be seen as subtype, or higher granularity type to the Pokémon Species. Some Pokémon Species include multiple different types of Pokémon, such as Vulpix vs. Alolan Vulpix (both have the same species, but have different types and moves). If two Pokémon belong to the same species but differ in anything else other than just visuals, they belong to different varieties. Varieties of the same species may differ in elemental types, base stats, evolution behaviour, learnset, gender ratio or available abilities.
+
+**Pokémon Forms** are a subtype to Pokémon Varieties. Pokémon Forms are different types of Pokémon where all "functional" aspects such as types, base stats, evolution and so on are the same, but have different appearances (sprites). An example would be the various colors and wing patterns of Vivillon. Note that sprite differences due to gender as well as shiny variants are not considered separate forms.
+
+Note that in other sources the term "Pokémon Form" is usually used for both Forms and Varieties as used here.
 
 ### PokéOne
 

@@ -104,8 +104,10 @@ When hunting, players typically try to catch Pokémon which have a desired natur
 The Individual Values are a part of the calculation of a Pokémons final / actual stats. IVs range from 0 to 31 in every stat and are directly applied to the final stats (scaled by Level). IVs are determined by random when a Pokémon is obtained. In PokéOne, IVs can be reset, called "rerolled" for a high price. Reroll Tokens (expensive) can additionally be used to lock IVs, which should not be reset. Rerolling IVs is one of the most expensive processes in PokéOne.
 
 ### Item
+Items are inanimate objects in PokéOne which can be consumed/used in or outside battles, given to Pokémon as held items for effects in battles, and can be sold to NPCs and other players. Items can be found laying around in the world ("Placed Items"), bought from NPCs or other players, obtained as rewards for battles, quests and bosses defeated, or found in loot boxes.
 
 ### Item Stat Boost
+Certain items can boost the stats of Pokémon, when given to them as held items. Some items only boost the stats if held by specific species of Pokémon, other items boost the stats of all Pokémon, regardless of species.
 
 ## J
 
@@ -113,35 +115,52 @@ The Individual Values are a part of the calculation of a Pokémons final / actua
 
 ## L
 ### Learnset
+The learnset is the set of moves, which a Pokémon can learn, and is available when configuring a Pokémon.
 
 ### Level
+Pokémon have a Level which scales their stats. Higher level Pokémon have higher stats and are thus generally "stronger" than low-level Pokémon. In PokéOne the minimum level possible is Lv. 5. The maximum level for player Pokémon is Lv. 100. However, some NPCs use Pokémon above Lv. 100, to a current maximum of around Lv. 138 (Darkrai Teammode boss with a 3-player Party).
+
+Additionally, in PokéOne, the player/trainer also has a level, which also starts at Lv. 5 when entering a new region (separate level per region) and goes up to Lv. 100. The trainer level limits the level of his Pokémon during battle (i.e. a Level 80 Pokémon used by a Level 50 trainer will only be Level 50 during battles, but will be Level 80 in all other circumstances, including evolution). Certain trainer levels may be required to access the next region.
 
 ### Location
+A Location is a part of the ingame world. A location features a set of Pokémon that can spawn and items that can be picked up there.
 
 ### Location Group
+Location Groups group together multiple locations which are very closely related, such as parts of a cave, floors of a tower, sections of a route with different spawns and similar.
 
 ### Lootbox
+Lootboxes in PokéOne contain random items and equipment (clothes, mounts). They come in two variants, red and blue lootboxes, where blue lootboxes contain one and red lootboxes three items. Blue lootboxes are obtained for free by just being online for a while, red lootboxes are obtained when leveling up the own trainer level, as reward for daily quests, or when bought with real money.
 
 ## M
 ### Mega Evolution, Mega Pokémon
+Mega Evolutions are a game mechanic, where certain Pokémon can perform a temporary evolution during battle, if it holds a certain item. Mega Evolutions boost the Pokémons stats and may change its type and ability. Only one mega evolution can be performed per battle, and only a few select species can perform mega evolutions.
+
+At the moment, Mega Evolutions are not available to the players of PokéOne. Some NPCs and bosses do however already use Mega Evolutions.
 
 ### Move
+A move is a possible action that a Pokémon can take during a turn in battle. A move can inflict damage on the opponent, cause a status condition (sleep, paralysis...), reduce or increase stats and more. Damaging moves are either physical or special moves. Physical moves use the Attack stat of the attacker and the Defense stat of the defender to determine the damage. Special moves use the Special Attack and Special Defense stats instead. A Pokémon may know at most 4 different moves at once. Power Points limit how often a move can be used during battle. The Elemental Type of the move determines how effective it is.
 
 ### Move Damage Class
+Move damage classes are categories for moves. They denote whether a move is a physical damaging move, a special damaging move, or a non-damaging move ("status move").
 
 ### Moveset
+The moveset is the set of a moves a Pokémon knows at the time, and that can be used in battle. A Pokémon may known at most 4 moves at once. The moves can be selected from the set of moves which it can learn, called the "learnset".
 
 ### Move Tutor
+A move tutor is an NPC which is able to teach one or more moves to a Pokémon.
 
 ## N
 ### Nature
+Every Pokémon has exactly one nature. The nature of a Pokémon can affect its stats. A nature boosts one stat by 10% and decreases one stat by 10%. Some natures increase and decrease the same stat, having no effect, called "neutral natures". Natures can be supporting the important aspects of a Pokémon ("good natures") or be detrimental to the desired qualities ("bad natures"). Which natures are good or bad depends mostly on the species.
 
 ### Non-Player Character (NPC)
+A human-like or Pokémon character that can be interacted with that is not controlled by an actual "real" player.
 
 ## O
 
 ## P
 ### Party 
+In PokéOne, up to three players can form a spontaneous team, called a Party. Whenever any of these players encounter a wild Pokémon, all other players of the party will also enter the same battle, resulting in a triple battle against three wild Pokémon. A party may also tackle NPC and boss battles together, given the battle is unlocked/available for all players. Some battles are party-locked and unable to party on.
 
 ### Placed Item
 
